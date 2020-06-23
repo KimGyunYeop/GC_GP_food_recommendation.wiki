@@ -5,3 +5,5 @@ Welcome to the GC_GP_food_recommendation wiki!
 # **Contents**
 
 [1. Overview](https://github.com/KimGyunYop/GC_GP_food_recommendation/wiki/Overview)
+
+[4. Demo](https://github.com/KimGyunYop/GC_GP_food_recommendation/wiki/Demo)
