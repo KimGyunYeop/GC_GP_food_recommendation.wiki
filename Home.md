@@ -7,3 +7,12 @@ Welcome to the **GC_GP_food_recommendation** wiki!
 [1. Overview](https://github.com/KimGyunYop/GC_GP_food_recommendation/wiki/Overview)
 
 [4. Demo](https://github.com/KimGyunYop/GC_GP_food_recommendation/wiki/Demo)
+
+# **Members**
+
+* **Kim gyun-yop**
+  > e-mail
+* **Bae jong-ho**
+  > e-mail
+* **Shin jae-won**
+  > pq1031@gmail.com
