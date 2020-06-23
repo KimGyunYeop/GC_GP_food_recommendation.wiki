@@ -2,4 +2,6 @@ Welcome to the GC_GP_food_recommendation wiki!
 
 ![Main](https://user-images.githubusercontent.com/44634710/85456372-e142bf00-b5d9-11ea-8089-9bf4aa3dc5d8.png)
 
+# **Contents**
+
 [1. Overview](https://github.com/KimGyunYop/GC_GP_food_recommendation/wiki/Overview)
