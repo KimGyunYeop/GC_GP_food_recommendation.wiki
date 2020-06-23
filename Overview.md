@@ -6,4 +6,4 @@
 
 ## **Key Features**
 ![KeyFeature](https://user-images.githubusercontent.com/44634710/85446452-696f9700-b5cf-11ea-98ff-ae17e3233b90.png)
-* Food Recommendation System : 
+* Food Recommendation System : After taking and analyzing the restaurant's data (comment, rate, store, nickname, relatable, etc), when the customer writes a rating and comments about the restaurant, they analyze the comments and recommend the menu that the customer would prefer.
