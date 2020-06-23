@@ -7,3 +7,13 @@
 ## **Key Features**
 ![KeyFeature](https://user-images.githubusercontent.com/44634710/85446452-696f9700-b5cf-11ea-98ff-ae17e3233b90.png)
 * Food Recommendation System : After taking and analyzing the restaurant's data (comment, rate, store, nickname, relatable, etc), when the customer writes a rating and comments about the restaurant, they analyze the comments and recommend the menu that the customer would prefer.
+
+## **Data Info**
+* _**Source**_ Crawling Review Data
+* _**Data Size**_ 120 stores, 25279 reviews
+* _**Feature**_ comment, rating, store, nickname, reliable, etc.
+
+## **Experiment Environment**
+* CPU Intel® Core™ i9-7900X
+* RAM 128GB
+* VGA Titan XP (x2)
