@@ -6,7 +6,7 @@ Welcome to the **GC_GP_food_recommendation** wiki!
 [1. Overview](https://github.com/KimGyunYop/GC_GP_food_recommendation/wiki/Overview)  
 [2. Implementation & Sample Code](https://github.com/KimGyunYop/GC_GP_food_recommendation/wiki/Implementation-&-Sample-Code)  
 [3. Demo](https://github.com/KimGyunYop/GC_GP_food_recommendation/wiki/Demo)  
-[4. PPT](https://drive.google.com/file/d/1wY9qnHPnR7IiJTnphbZy3qjVTvaxeLqq/view?usp=sharing)  
+[4. GC_GP_food_recommendation_PPT](https://drive.google.com/file/d/12Pf0-Mj1jo8ko9I9rwhcnJrvqgJ65u39/view?usp=sharing)  
 
 # **Members**  
 * **Kim gyun-yeop**
