@@ -12,6 +12,6 @@ Welcome to the **GC_GP_food_recommendation** wiki!
 * **Kim gyun-yeop**
   > gyop0817@naver.com
 * **Bae jong-ho**
-  > e-mail
+  > jhtop96@naver.com
 * **Shin jae-won**
-  > pq1031@gmail.com
+  > pq1031@naver.com
