@@ -5,7 +5,7 @@
 * Owners of restaurants are burdened with the cost of disposing of food waste, which makes them difficult to stock and manage.
 
 ## **Key Features**
-![KeyFeature](https://user-images.githubusercontent.com/44634710/85446452-696f9700-b5cf-11ea-98ff-ae17e3233b90.png)
+![KeyFeature](https://user-images.githubusercontent.com/44634710/85525991-91e5a880-b644-11ea-8d43-2bce8c4fcc58.png)  
 * Food Recommendation System : After taking and analyzing the restaurant's data (comment, rate, store, nickname, relatable, etc), when the customer writes a rating and comments about the restaurant, they analyze the comments and recommend the menu that the customer would prefer.
 
 ## **Data Info**
