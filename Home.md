@@ -13,7 +13,7 @@ Welcome to the **GC_GP_food_recommendation** wiki!
 # **Members**
 
 * **Kim gyun-yop**
-  > e-mail
+  > gyop0817@naver.com
 * **Bae jong-ho**
   > e-mail
 * **Shin jae-won**
