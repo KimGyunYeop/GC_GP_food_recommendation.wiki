@@ -2,7 +2,7 @@
 ![SystemFlow](https://user-images.githubusercontent.com/44634710/85506597-a5384a00-b62b-11ea-93b7-02bc7be5dc68.png)
 
 ### **1. Data Crawling**  
-Crawl the Yogiyo website to get data for many restaurants.  
+Crawl review data of 60 stores in yogiyo.
 
     main_url= "https://www.yogiyo.co.kr/api/v1/reviews/"
     store_list = store_data["ID"]
