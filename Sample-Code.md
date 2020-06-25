@@ -34,49 +34,47 @@ Crawl review data of 60 stores in Yogiyo and format dataset to our model.
 Data cleaning with BERT or RNN classifier.  
 BERT Classifier Model   
 
-class BERTClassifier(nn.Module):
-    def __init__(self,
-                 bert,
-                 hidden_size=768,
-                 num_classes=2,
-                 dr_rate=None,
-                 params=None):
-        super(BERTClassifier, self).__init__()
-        self.bert = bert
-        self.dr_rate = dr_rate
+    class BERTClassifier(nn.Module):
+        def __init__(self,
+                     bert,
+                     hidden_size=768,
+                     num_classes=2,
+                     dr_rate=None,
+                     params=None):
+            super(BERTClassifier, self).__init__()
+            self.bert = bert
+            self.dr_rate = dr_rate
 
-        self.classifier = nn.Linear(hidden_size, num_classes)
-        if dr_rate:
-            self.dropout = nn.Dropout(p=dr_rate)
+            self.classifier = nn.Linear(hidden_size, num_classes)
+            if dr_rate:
+                self.dropout = nn.Dropout(p=dr_rate)
 
-    def gen_attention_mask(self, token_ids, valid_length):
-        attention_mask = torch.zeros_like(token_ids)
-        for i, v in enumerate(valid_length):
-            attention_mask[i][:v] = 1
-        return attention_mask.float()
+        def gen_attention_mask(self, token_ids, valid_length):
+            attention_mask = torch.zeros_like(token_ids)
+            for i, v in enumerate(valid_length):
+                attention_mask[i][:v] = 1
+            return attention_mask.float()
 
-    def forward(self, token_ids, valid_length, segment_ids):
-        attention_mask = self.gen_attention_mask(token_ids, valid_length)
+        def forward(self, token_ids, valid_length, segment_ids):
+            attention_mask = self.gen_attention_mask(token_ids, valid_length)
 
-        _, pooler = self.bert(input_ids=token_ids, token_type_ids=segment_ids.long(),
+            _, pooler = self.bert(input_ids=token_ids, token_type_ids=segment_ids.long(),
                               attention_mask=attention_mask.float().to(token_ids.device))
-        if self.dr_rate:
-            out = self.dropout(pooler)
-        return self.classifier(out)
+            if self.dr_rate:
+                out = self.dropout(pooler)
+            return self.classifier(out)
 
-* Training   
-
-    for e in range(num_epochs):
-        train_acc = 0.0
-        test_acc = 0.0
+**Training**
+    
+    for e in range(num_epochs):        
+        train_acc = 0.0        
+        test_acc = 0.0        
         model.train()
-        for batch_id, (token_ids, valid_length, segment_ids, label) in enumerate(tqdm(train_dataloader)):
+        for batch_id, (tokens, label) in enumerate(tqdm(train_dataloader)):
             optimizer.zero_grad()
-            token_ids = token_ids.long().to(device)
-            segment_ids = segment_ids.long().to(device)
-            valid_length = valid_length
+            tokens = tokens.long().to(device)
             label = label.long().to(device)
-            out = model(token_ids, valid_length, segment_ids)
+            out = model(tokens)
             loss = loss_fn(out, label)
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), max_grad_norm)
@@ -88,20 +86,18 @@ class BERTClassifier(nn.Module):
                                                                          train_acc / (batch_id + 1)))
         print("epoch {} train acc {}".format(e + 1, train_acc / (batch_id + 1)))
         model.eval()
-        for batch_id, (token_ids, valid_length, segment_ids, label) in enumerate(tqdm(test_dataloader)):
-            token_ids = token_ids.long().to(device)
-            segment_ids = segment_ids.long().to(device)
-            valid_length = valid_length
+        for batch_id, (tokens, label) in enumerate(tqdm(test_dataloader)):
+            tokens = tokens.long().to(device)
             label = label.long().to(device)
-            out = model(token_ids, valid_length, segment_ids)
+            out = model(tokens)
             test_acc += calc_accuracy(out, label)
         print("epoch {} test acc {} | best acc {}".format(e + 1, test_acc / (batch_id + 1), best_acc / (batch_id + 1)))
         if best_acc < test_acc:
             print("new_recode")
             best_acc = test_acc
             best_epoch = e
-            best_param = model.state_dict()
-
+            best_param = model.state_dict()  
+  
 ### **3. Recommendation**  
     data_train = pd.read_excel(train_path,index_col=0, converters = {"id":np.int32})
     data_test = pd.read_excel(test_path,index_col=0, converters = {"id":np.int32})
