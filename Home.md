@@ -8,7 +8,7 @@ Welcome to the **GC_GP_food_recommendation** wiki!
 [3. Demo](https://github.com/KimGyunYop/GC_GP_food_recommendation/wiki/Demo)   
    
 [PPT](https://drive.google.com/file/d/1R9BMU879IeAleA0JGmMcKBzlxGItjXkY/view?usp=sharing)  
-[presentation vedio](https://youtu.be/rioO3IDJHTg)  
+[presentation video](https://youtu.be/rioO3IDJHTg)  
 # **Members**  
 * **Kim gyun-yeop**
   > gyop0817@naver.com
